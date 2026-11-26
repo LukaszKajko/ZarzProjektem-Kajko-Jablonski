@@ -1,0 +1,23 @@
+zad1.
+S – Mocne strony
+1. Prosta i intuicyjna aplikacja mobilna minimalizująca liczbę kroków do rozpoczęcia tłumaczenia. 85%
+2. Modułowa budowa systemu ( tłumaczenie AI, transmisja bezprzewodowa) ułatwiająca rozwój i testowanie. 80%
+3. Nastawienie na realny scenariusz turystyczny (szybka komunikacja bez konieczności nauki lokalnego języka). 90%
+
+W – Słabe strony
+1. Jakości i szybkości tłumaczenia od dostępności oraz stabilności łącza internetowego (szczególnie za granicą). 70%
+2. Ograniczone zasoby sprzętowe i budżetowe na wczesnym etapie rozwoju (zespół studencki / prototyp). 65%
+3. Ryzyko błędów w rozpoznawaniu mowy w głośnym otoczeniu oraz przy silnych akcentach. 55% 
+
+O – Szanse
+1. Rosnący ruch turystyczny i zapotrzebowanie na narzędzia przełamujące bariery językowe. 75%
+2. Współpraca z biurami podróży, przewodnikami i obiektami turystycznymi (wynajem lub licencje). 40%
+3. Dofinansowania, granty lub programy wsparcia innowacji technologicznych dla młodych zespołów. 25% 
+
+T – Zagrożenia 
+1. Silna konkurencja ze strony dużych firm technologicznych. 80%
+2. Zmiany w polityce API, cennikach lub warunkach korzystania z zewnętrznych modeli AI. 50%
+3. Problemy z certyfikacją, kompatybilnością sprzętową lub zmianami systemów iOS/Android. 30% 
+zad2.
+Mocne strony i szanse: Najwyższe prawdopodobieństwo dotyczy dopasowania koncepcji do potrzeb turystów (90%) oraz ogólnego wzrostu ruchu turystycznego (75%). Warto wzmacniać działania pozwalające pozyskać partnerów (40%), aby zwiększyć szansę ich realizacji.
+Słabe strony i zagrożenia: Największą uwagę na wczesnym etapie należy zwrócić na zależność od internetu (70%), ograniczone zasoby (65%) oraz silną konkurencję rynkową (80%) – m.in. poprzez rozwój trybu offline/hybrydowego i dopracowanie konkretnych funkcji dla podróżników.
