@@ -1,0 +1,9 @@
+Zad1.
+Zintegrowany system słuchawek tłumaczących oraz aplikacji mobilnej zostanie poddany testom obciążeniowym dla 50000 jednoczesnych użytkowników
+w 10-dniowych cyklach bez przerw, aby sprawdzić stabilność, opóźnienie oraz wydajność. Równolegle zostaną przeprowadzone testy jakości na 30000
+próbkach oraz testy użyteczności z udziałem 200 nowych użytkowników, którzy przetestują instalację, obsługę i zrozumienie działania aplikacji.
+Efektem końcowym będzie przetestowana w warunkach zbliżonych do rzeczywistych wersja rozwiązania.
+
+Zad2.
+W tym celu zostaną wykorzystane zewnętrzne narzędzia do testów obciążeniowych ruchu strumieniowego lub zostaną zaprojektowane własne
+skrypty symulujące równoległe sesje audio i zapytania do modeli AI wraz z ciągłym zapisem metryk wydajności.
