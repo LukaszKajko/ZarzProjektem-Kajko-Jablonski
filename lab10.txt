@@ -7,7 +7,7 @@ Czas pracy słuchawek na jednym ładowaniu - min. 6 godzin ciągłego tłumaczen
 
 Zasięg transmisji bezprzewodowej - min. 10 metrów
 
-Maksymalny rozmiar aplikacji końcowej* - maks. 120 MB
+Maksymalny rozmiar aplikacji końcowej - maks. 120 MB
 
 Liczba obsługiwanych języków (w wersji startowej) - min. 15 języków
 
