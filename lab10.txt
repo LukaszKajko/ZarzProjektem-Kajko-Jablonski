@@ -1,41 +1,22 @@
 Zad1.
 Średnie opóźnienie tłumaczenia - maks. 800 ms
-
 Skuteczność rozpoznawania mowy - min. 92% w warunkach umiarkowanego hałasu
-
 Czas pracy słuchawek na jednym ładowaniu - min. 6 godzin ciągłego tłumaczenia
-
 Zasięg transmisji bezprzewodowej - min. 10 metrów
-
 Maksymalny rozmiar aplikacji końcowej - maks. 120 MB
-
 Liczba obsługiwanych języków (w wersji startowej) - min. 15 języków
-
-
 
 Zad3.
 -Sponsor Projektu / Zarząd: Nadzoruje budżet, strategię biznesową i decyzje inwestycyjne. Pilnuje zgodności rozwoju produktu z celami komercyjnymi.
-
 -Kierownik Projektu (PM): Prowadzi harmonogram, zasoby, ryzyka i komunikację w zespole. Kontroluje realizację kamieni milowych i terminowość prac.
-
 -Architekt Systemu (Tech Lead): Projektuje architekturę systemu, wzorzec MVC i zasady integracji modułów. Nadzoruje jakość kodu oraz spójność warstwy AI, aplikacji i sprzętu.
-
 -Inżynier ASR (rozpoznawanie mowy): Rozwija modele zamieniające mowę na tekst w różnych językach. Odpowiada za filtrację szumów i skuteczność rozpoznawania w hałasie.
-
 -Inżynier NLP / Tłumaczeń AI: Buduje i optymalizuje modele tłumaczące tekst z zachowaniem kontekstu. Weryfikuje poprawność przekładów potocznych i czas odpowiedzi modeli.
-
 -Inżynier TTS (synteza mowy): Generuje naturalne komunikaty głosowe z przetłumaczonego tekstu. Dba o płynność, intonację i czystość dźwięku w słuchawkach.
-
 -Programista aplikacji mobilnej (Android/iOS): Tworzy intuicyjny interfejs użytkownika do obsługi słuchawek i tłumaczeń. Zapewnia prostą nawigację oraz stabilność na różnych wersjach systemów.
-
 -Programista modułu Kontrolera i API: Realizuje moduł koordynujący przepływ danych, walidację i obsługę błędów. Zapewnia stabilność komunikacji między aplikacją, AI i transmisją.
-
 -Inżynier łączności bezprzewodowej: Projektuje dwukierunkowy przesył audio i danych między telefonem a słuchawkami. Minimalizuje opóźnienia, gubienie pakietów i wpływ zakłóceń.
-
 -Inżynier elektroniki / embedded: Opracowuje elektronikę i oprogramowanie wbudowane prototypu słuchawek. Odpowiada za układy sterujące, mikrofony i zarządzanie zasilaniem.
-
 -Specjalista ds. akustyki: Dobiera przetworniki oraz projektuje redukcję hałasu otoczenia. Bada jakość dźwięku i zachowanie prototypów w różnych warunkach.
-
 -Inżynier QA i testów obciążeniowych: Tworzy i uruchamia testy automatyczne, integracyjne, stabilnościowe oraz obciążeniowe. Weryfikuje wydajność pod dużym ruchem i zgłasza błędy.
-
 -Specjalista ds. usability i wdrożeń: Przeprowadza testy użyteczności z nowymi użytkownikami i bada intuicyjność obsługi. Przygotowuje instrukcje oraz wspiera wdrożenia B2C i B2B.
