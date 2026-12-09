@@ -1,48 +1,28 @@
 Zad1.
 I. W ramach VII poziomu gotowości technologicznej zrealizowane zostaną prace badawcze w następującym zakresie:
-
 wprowadzenie korekt programistycznych oraz sprzętowych wynikających z odchyleń, opóźnień i uwag z usability wykrytych podczas testów serwerowych i użytkowych na VI poziomie gotowości technologicznej;
-
 przygotowanie bardziej zaawansowanego prototypu słuchawek oraz aplikacji mobilnej (w tym optymalizacja obsługi języków, filtracji szumów i czasu pracy na baterii) i przeprowadzenie testów w warunkach operacyjnych (np. podczas prawdziwych rozmów i podróży turystycznych);
-
 ostateczny test systemu przeprowadzony na grupie 50 000 użytkowników w warunkach operacyjnych.
-
 II. Zakładany efekt końcowy VII poziomu gotowości technologicznej obejmuje następujące rezultaty:
-
 dokonanie demonstracji zaawansowanego prototypu słuchawek tłumaczących z AI wraz z aplikacją mobilną w warunkach operacyjnych;
-
 potwierdzenie, że system działa stabilnie i użytecznie w rzeczywistych sytuacjach komunikacyjnych z udziałem dużej grupy użytkowników, co oznacza osiągnięcie VII poziomu gotowości technologicznej.
 
 Zad2.
 I. W ramach VIII poziomu gotowości technologicznej zrealizowane zostaną prace w następującym zakresie:
-
 pomiar założonych parametrów końcowej wersji słuchawek tłumaczących z AI oraz aplikacji mobilnej (m.in. opóźnienia tłumaczenia, skuteczności rozpoznawania mowy i czasu pracy na baterii) względem faktycznie uzyskanych wyników z poprzednich etapów;
-
 przeprowadzenie pełnych testów ostatecznej formy produktu w środowisku naturalnym i potwierdzenie spełnienia wymogów bezpieczeństwa, łączności oraz jakości;
-
 przygotowanie raportów z pomiarów i testów oraz kompletnej dokumentacji technicznej, certyfikacyjnej i szkoleniowej dla użytkowników oraz partnerów.
-
 II. Zakładany efekt końcowy VIII poziomu gotowości technologicznej obejmuje następujące rezultaty:
-
 zakończono badania oraz demonstrację ostatecznej formy systemu słuchawek tłumaczących z AI i aplikacji mobilnej;
-
 osiągnięto VIII poziom gotowości technologicznej i oficjalnie potwierdzono, że docelowy poziom technologii został osiągnięty, a produkt może być bezpiecznie i skutecznie stosowany w przewidywanych warunkach turystycznych.
 
 Zad3.
 I. W ramach IX poziomu gotowości technologicznej zrealizowane zostaną prace w następującym zakresie:
-
 przygotowanie dokumentacji projektowej w ujęciu holistycznym.
-
 przygotowanie i uzupełnienie dokumentów standardów jakościowych dla świadczonej usługi tłumaczenia w czasie rzeczywistym oraz obsługi słuchawek;
-
 przygotowanie pełnej, ostatecznej instrukcji użytkowania słuchawek tłumaczących z AI oraz aplikacji mobilnej.
-
 II. Zakładany efekt końcowy IX poziomu gotowości technologicznej obejmuje następujące rezultaty:
-
 opracowanie kompletnej dokumentacji projektowej;
-
 opracowanie dokumentów standardów jakościowych dla usługi tłumaczenia w czasie rzeczywistym i współpracy ze słuchawkami;
-
 opracowanie ostatecznej instrukcji użytkowania systemu słuchawek tłumaczących i aplikacji mobilnej.
-
 Efektem końcowym będzie osiągnięcie IX poziomu gotowości technologicznej. Nastąpi potwierdzenie, że technologia w warunkach rzeczywistych odniosła zamierzony efekt i może zostać wykorzystana komercyjnie. W związku z powyższym spółka przejdzie do realizacji komponentu wdrożeniowego i sprzedaży produktu.
